@@ -4,6 +4,31 @@ models:
   - name: bronze_customer
     config:
       materialized: view
+
   - name: bronze_returns
     config:
       materialized: view
+    
+  - name: bronze_store
+    columns:
+        - name: store_sk
+          data_tests: 
+            - unique
+            - not_null
+        - name: store_name
+          data_tests: 
+            - accepted_values:
+                arguments: # available in v1.10.5 and higher. Older versions can set the <argument_name> as the top-level property.
+                    values: ['MegaMaaaart Manhattan', 'MegaMart Brooklyn', 'MegaMart Austin', 'MegaMart San Jose', 'MegaMart Toronto']
+                config:
+                    severity: warn 
+
+  - name: bronze_sales
+    columns:
+        - name: sales_id
+          data_tests:
+            - unique
+            - not_null
+        - name: gross_amount
+          data tests:
+            - generic_non_negative

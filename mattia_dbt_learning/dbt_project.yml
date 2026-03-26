@@ -32,3 +32,15 @@ models:
   mattia_dbt_learning: # project name
     bronze:
       +materialized: table
+      +schema: bronze
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
+
+
+seeds:
+  mattia_dbt_learning: 
+      +schema: bronze
