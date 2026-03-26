@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: source                # Source name here in the project
+    database: dbt_learning_dev  # Databricks catalog (1)
+    schema: raw                 # Databricks schema  (2)
+    tables:                     # dbt_learning_dev.raw.table_name
+      - name: fact_sales
+      - name: fact_returns
+      - name: dim_date
+      - name: dim_store
+      - name: dim_product
+      - name: dim_customer
