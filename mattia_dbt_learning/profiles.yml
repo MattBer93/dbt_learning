@@ -6,7 +6,7 @@ mattia_dbt_learning:
       http_path: /sql/1.0/warehouses/548e99b1d667e51b
       schema: default
       threads: 1
-      token: REMOVED
+      token: 
       type: databricks
     prod:
       catalog: dbt_learning_prod
@@ -14,7 +14,7 @@ mattia_dbt_learning:
       http_path: /sql/1.0/warehouses/548e99b1d667e51b
       schema: default
       threads: 1
-      token: REMOVED
+      token: 
       type: databricks
   target: dev
     
