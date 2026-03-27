@@ -8,4 +8,13 @@ mattia_dbt_learning:
       threads: 1
       token: REMOVED
       type: databricks
+    prod:
+      catalog: dbt_learning_prod
+      host: dbc-d77e5a73-d2a5.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/548e99b1d667e51b
+      schema: default
+      threads: 1
+      token: REMOVED
+      type: databricks
   target: dev
+    
